@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# AWS data logs (contain sensitive billing information)
+aws_raw_data.log
+aws_raw_data.log.*
+*.log
+functions.json
